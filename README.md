@@ -1,39 +1,21 @@
+# Olá, sou Caio Dutra 👋
 
+**Desenvolvimento web com apoio de IA · Automação de processos · Integrações**
 
-# Olá, me chamo Caio Dutra! 
-# Bem vindo ao meu perfil GitHub 👋
+Vim da arquitetura e hoje participo do desenvolvimento de sistemas de atendimento e gestão. Gosto de entender como as pessoas trabalham e traduzir essas necessidades em decisões sobre o funcionamento da aplicação.
 
-- 🔭 Atualmente estou trabalhando em meu desenvolvimento profissional
-- 🌱 Atualmente estou aprendendo lógica de programação e desenvolvimento em Java
-- 👯 Estou procurando colaborar em qualquer projeto que me faça ser um melhor profissional
-- 🤔 Estou procurando ajuda com orientação a objetos e backend em geral
-- ⚡ Curiosidade: Saí da área de arquitetura e estou mergulhando na área da tecnologia
+Por exemplo, ao incluir um campo em uma tela, penso em quem vai preenchê-lo, quando ele deve aparecer e como a resposta muda a próxima etapa do processo.
 
-## Ferramentas e Tecnologias
+## Projetos em que contribuí
 
-   <div style="display: flex; justify-content: space-around;">
-   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original.svg" width="40" height="40"/>  
-   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/canva/canva-original.svg" width="40" height="40"/> 
-   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/firebase/firebase-original.svg" width="40" height="40"/>                     
-   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/composer/composer-original.svg" width="40" height="40"/>            
-   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" width="40" height="40"/>            
-   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" width="40" height="40"/>   
-   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" width="40" height="40"/>                                     
-   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="40" height="40"/>
-   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" width="40" height="40"/>   
-   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vercel/vercel-original.svg" width="40" height="40"/>
-   </div>
+- **Atendimento** · Priorização e notificações de conversas transferidas entre atendentes.
+- **Automação** · Configuração dos dias da semana em que uma mensagem pode ser enviada.
+- **IA aplicada** · Uso de imagens como material de apoio para agentes de atendimento.
+- **Gestão** · Acompanhamento da importação de mídias durante a migração de dados de um CRM.
 
-## O que estou aprendendo
-   <div style="display: flex;">
-   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="40" height="40"/>
-   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" width="40" height="40"/>
-   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" width="40" height="40"/>       
-   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/insomnia/insomnia-original.svg" width="40" height="40"/>            
-   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" width="40" height="40"/> 
-   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg"  width="40" height="40"/>          
-   </div>
-   
+## Como trabalho e o que estou aprendendo
+
+Uso IA para transformar regras de negócio em código. Tenho trabalhado em projetos com Go, TypeScript, React, Next.js e PostgreSQL. Estou aprofundando meus conhecimentos em leitura de código, testes e investigação de erros para ganhar autonomia técnica.
 
 ## Contato
   <div>
